@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Resturent Application </title>
+</head>
+<body>
+    <form onsubmit="handleFormData(event)">
+        <label for="price">Enter Price:</label>
+        <input type="number" id="price" name="price">
+        <br>
+        <br>
+
+        <label for="dish">Enter Dish:</label>
+        <input type="text" id="dish" name="dish">
+
+        <br>
+        <br>
+
+        <label for="table">Choose a Table:</label>
+
+        <select name="table" id="table">
+        <option value="table1">Table 1</option>
+        <option value="table2">Table 2</option>
+        <option value="table3">Table 3</option>
+        <option value="table4">Table 4</option>
+        </select>
+        <br>
+        <br>
+        <button type="submit" id="button">Add to Bill</button>
+
+
+       
+
+
+    </form>
+
+        <ul id="tab1" >Table 1 order list</ul>
+        <ul id="tab2">Table 2 order list</ul>
+        <ul id="tab3">Table 3 order list </ul>
+</body>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/axios/1.5.1/axios.min.js"></script>
+<script src="script.js"></script>
+</html>
